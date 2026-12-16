@@ -1,0 +1,3 @@
+main feature
+Description: this file contains the main feature
+Second line: short description of the feature
